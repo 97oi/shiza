@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 94d99067a7beb3b4e992b14f7363a720, type: 3}
+  m_Name: RadioPuzzleBank
+  m_EditorClassIdentifier: Assembly-CSharp::Schizophasia.RadioPuzzleBank
+  templates:
+  - id: radio-a
+    sample: 000000000200000001000000
+    buttons: 00000000010000000200000003000000
+  - id: radio-b
+    sample: 03000000010000000300000000000000
+    buttons: 02000000000000000300000001000000
+  - id: radio-c
+    sample: 0200000001000000000000000300000001000000
+    buttons: 01000000030000000000000002000000
+  - id: radio-d
+    sample: 000000000100000003000000
+    buttons: 00000000010000000200000002000000
+  - id: radio-e
+    sample: 01000000030000000200000001000000
+    buttons: 01000000000000000200000000000000
+  - id: radio-f
+    sample: 0000000002000000010000000000000003000000
+    buttons: 00000000020000000300000000000000

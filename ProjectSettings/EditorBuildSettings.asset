@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/1.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Scenes/Main.unity
+    guid: 02146e4de1285e441b2cdc99ac31905d
+  m_configObjects:
+    com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: e0bc5d4b3d7d7404baaf0b2121529218, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 3a41b7dbbdd9d3944b2ab06e8d0cade1, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 53c327a7fc760134fbf09f0782bae372, type: 2}
+  m_UseUCBPForAssetBundles: 0

@@ -1,0 +1,8 @@
+{
+    "name": "SCHIZOPHASIA.EditMode.Tests",
+    "rootNamespace": "Schizophasia.Tests",
+    "references": ["SCHIZOPHASIA.Core"],
+    "includePlatforms": ["Editor"],
+    "optionalUnityReferences": ["TestAssemblies"],
+    "autoReferenced": false
+}

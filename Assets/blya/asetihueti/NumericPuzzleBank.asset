@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8702f04d5364fe4989d4350aa44946a, type: 3}
+  m_Name: NumericPuzzleBank
+  m_EditorClassIdentifier: Assembly-CSharp::Schizophasia.NumericPuzzleBank
+  templates:
+  - id: sequence-1
+    first: 2
+    step: 2
+    choices: 080000000d00000010000000
+  - id: sequence-2
+    first: 3
+    step: 3
+    choices: 0c0000001100000014000000
+  - id: sequence-3
+    first: 4
+    step: 4
+    choices: 100000001300000017000000
+  - id: sequence-4
+    first: 6
+    step: 5
+    choices: 15000000180000001c000000
+  - id: sequence-5
+    first: 8
+    step: 6
+    choices: 1a0000001d00000022000000
+  - id: sequence-6
+    first: 2
+    step: 2
+    choices: 090000000d00000010000000
+  - id: sequence-7
+    first: 3
+    step: 3
+    choices: 0b0000001100000014000000
+  - id: sequence-8
+    first: 4
+    step: 4
+    choices: 0f0000001300000017000000

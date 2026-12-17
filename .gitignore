@@ -1,0 +1,13 @@
+/*
+!/.gitignore
+!/Assets/
+!/Packages/
+!/ProjectSettings/
+/Assets/Resources/DevAgentSettings.asset*
+*.keystore
+*.jks
+*.pfx
+*.pem
+*.key
+.env
+.env.*

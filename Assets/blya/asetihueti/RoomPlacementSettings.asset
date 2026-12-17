@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 137cf30fd177f04469b504b248d1234f, type: 3}
+  m_Name: RoomPlacementSettings
+  m_EditorClassIdentifier: Assembly-CSharp::Schizophasia.RoomPlacementSettings
+  PuzzleWidth: 0.3
+  SurfaceMargin: 0.06
+  Gap: 0.15
+  MinHeight: 0.65
+  MaxHeight: 1.4
+  ApproachDepth: 0.46
+  ApproachWidth: 0.44
+  ApproachHeight: 1.65
+  MaximumReach: 0.85
+  FallbackDistance: 1.1
+  ManualStep: 0.1
+  HorrorMinDistance: 1.65
+  MaximumZones: 3
+  LoadTimeout: 12
+  WallGap: 0.02
+  WallBackDepth: 0.035
+  DoorClearance: 0.55
+  WallSize: {x: 0.32, y: 0.29, z: 0.16}
+  FreeSpaceSize: {x: 0.36, y: 0.3, z: 0.36}
+  SurfaceSize: {x: 0.32, y: 0.29, z: 0.32}
+  ObstacleMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  LowestBelowEyes: 0.9
+  HighestBelowEyes: 0.13
+  WallCenterBelowEyes: 0.52
+  AssemblyCenterBelowEyes: 0.29
+  FallbackCenterBelowEyes: 0.53
+  ShoulderBelowEyes: 0.29
+  ShoulderForward: 0.1
+  ComfortableHandReach: 0.79
+  HandClearance: 0.025
+  WorkingEdgeHeight: 0.02
+  ValidStandingEyeHeight: 0.95
